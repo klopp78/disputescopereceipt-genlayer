@@ -2,6 +2,6 @@
   "name": "disputescopereceipt-genlayer",
   "private": true,
   "type": "module",
-  "scripts": {"verify:deployment": "node scripts/verify-deployment.mjs"},
+  "scripts": {"verify:deployment": "node scripts/verify-deployment.mjs", "verify:workflow": "node scripts/verify-workflow.mjs"},
   "dependencies": {"genlayer-js": "2.0.0"}
 }

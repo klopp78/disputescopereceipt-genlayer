@@ -81,9 +81,32 @@ commit `49546d6fd747f98b056dbd9988aec5424e6bbc5b`. See
 `deployments/source-verification.json`. Reproduce read-only with `npm ci` and
 `npm run verify:deployment`. It never accepts a key or sends transactions.
 
-Live synthetic demo is **in progress**, not yet a completed bilateral workflow:
-the proposal transaction is finalized and its exact agreement read back;
-counterparty acceptance, filing, response and assessment are not yet verified.
-See `deployments/status.json` for the last verified checkpoint. This demo is not
-organic usage, a legal agreement or proof of payment.
+The **complete synthetic two-account workflow is finalized and verified**:
+propose, counterparty acceptance, dispute filing, opposing-party response, and
+consensus scope assessment. Its result is `in_scope`; the applicable delivery
+clause, inapplicable investment exclusion and explanations are in the receipt.
+
+- Agreement: `dsa_52bce52caac46322f4f75ea9485c9f86213fb94ecff52b501eb9e61c834f92a7`
+- Case: `dsc_a07a344f46ec4376f11356952dc6b08d0b2f08f5dcea58c17b1cca058cbdde64`
+- Receipt: `dsr_f831bee60b846d6816f011338742952600bc6a3635fe6fa6909e7e278c77ab26`
+- Assessment: [finalized transaction](https://explorer-studio.genlayer.com/tx/0xf0cdae675640728c5be691146ca26bbbd9d59858009f3b73deef1fb4a2c8b9d8)
+
+Run `npm run verify:workflow` to independently reproduce
+`deployments/live-proof.json`. The script verifies the five transactions' exact
+input arguments, named senders, destination, full-consensus mode, successful
+finality and specific returned IDs. It then recomputes content and record hashes,
+checks all frozen-material bindings, derives the outcome and checks pagination.
+It is read-only and never requests a wallet. Studio RPC must be available.
+
+The proof also retains three **failed** attempts separately: empty acceptance
+arguments, a malformed model answer and a non-party assessment. None generated
+an assessment receipt. The malformed model transaction demonstrates a real
+reliability limitation: strict output validation can reject a model answer, so
+clients must verify execution success and recover without altering the case.
+One leader-only simulation succeeded but is not counted as on-chain evidence.
+Only the later successful full-consensus assessment is used for the receipt.
+
+All demonstration accounts are developer-controlled and user value was zero.
+This demo is not organic usage, a legal agreement, model-accuracy benchmarking or
+proof of payment. Never mistake a finalized error transaction for a successful write.
 This is an Intelligent Contracts submission, not a standalone browser application.

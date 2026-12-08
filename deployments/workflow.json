@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "agreement_id": "dsa_52bce52caac46322f4f75ea9485c9f86213fb94ecff52b501eb9e61c834f92a7",
+  "case_id": "dsc_a07a344f46ec4376f11356952dc6b08d0b2f08f5dcea58c17b1cca058cbdde64",
+  "receipt_id": "dsr_f831bee60b846d6816f011338742952600bc6a3635fe6fa6909e7e278c77ab26",
+  "transactions": [
+    {"method":"propose_agreement","hash":"0xd284b41e1ac2e2050da08ebd007866c5e5bcfe6b6e37447e4be16980c934d42e"},
+    {"method":"accept_agreement","hash":"0xe46b2454d5bb36c2ce5a4129e903ad19558974cde4f2ae8c95e11b8aa64080dc"},
+    {"method":"file_dispute","hash":"0x8547e3e5cc609a270c7a4add5a5d3d609ec836019f6899d3179e554629e0db76"},
+    {"method":"respond_dispute","hash":"0x92e00ff3d8bbce1fda24ab815490450b6bf720f440e27238fa351b9305135316"},
+    {"method":"assess_scope","hash":"0xf0cdae675640728c5be691146ca26bbbd9d59858009f3b73deef1fb4a2c8b9d8"}
+  ],
+  "failed_attempts": [
+    {"hash":"0xe8c914bd03531e2d2c9c94ae45f64ed240f201d7888f4972e1a8b52ba0d1d12b","reason":"accept_agreement empty arguments: unknown_agreement"},
+    {"hash":"0xb5b7582ec3aa644721f60bd134e63453a9cc08aa1b92873c6cdc96189e850215","reason":"assess_scope model schema rejected: invalid_model_response"},
+    {"hash":"0x497e930a02bdaea434bf02fcffc0315075960cf1d177899d05dda4f12de6452f","reason":"assess_scope called by non-party: party_only"}
+  ]
+}
