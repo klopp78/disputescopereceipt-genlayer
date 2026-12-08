@@ -65,6 +65,7 @@ pip install -r requirements-test.txt
 GENVM_VERSION=v0.6.0-rc19 python -m pytest tests -q
 ```
 
+52 tests pass in [public CI](https://github.com/klopp78/disputescopereceipt-genlayer/actions/runs/48090834147).
 Tests execute the submitted contract through official GenLayer Direct Mode, with
 mocked LLM host answers. They cover permissions, consent/content binding, all outcome
 classes, exclusions, deadlines, retries/history, concurrent IDs, malformed answers,
@@ -73,6 +74,16 @@ Mocked tests do not establish live model accuracy or a live network deployment.
 
 ## Deployment status
 
-Not deployed yet. No live workflow or network address is claimed until verified.
-Target: GenVM v0.4 on Studio Studionet; fee-aware GenLayer JS for verification.
+GenVM v0.4 on Studionet (61999):
+[`0x09c54cCec244ACB0E1d6d8a1AA87b2171D584d3F`](https://explorer-studio.genlayer.com/address/0x09c54cCec244ACB0E1d6d8a1AA87b2171D584d3F).
+Deployment transaction finalized successfully; the complete deployed source matches
+commit `49546d6fd747f98b056dbd9988aec5424e6bbc5b`. See
+`deployments/source-verification.json`. Reproduce read-only with `npm ci` and
+`npm run verify:deployment`. It never accepts a key or sends transactions.
+
+Live synthetic demo is **in progress**, not yet a completed bilateral workflow:
+the proposal transaction is finalized and its exact agreement read back;
+counterparty acceptance, filing, response and assessment are not yet verified.
+See `deployments/status.json` for the last verified checkpoint. This demo is not
+organic usage, a legal agreement or proof of payment.
 This is an Intelligent Contracts submission, not a standalone browser application.

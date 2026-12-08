@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-08T15:22:34.003Z",
+  "chain_id": 61999,
+  "address": "0x09c54cCec244ACB0E1d6d8a1AA87b2171D584d3F",
+  "version": "disputescope.v1",
+  "source_commit": "49546d6fd747f98b056dbd9988aec5424e6bbc5b",
+  "deploy_transaction": "0x77629b237db83d214b9b7794e23f69da6f83acecd9812837cf027a74f84d7536",
+  "status": "FINALIZED",
+  "execution": "SUCCESS",
+  "source_matched": true,
+  "source_normalization": "CRLF to LF, trimEnd",
+  "source_sha256": "dca8f8e6ec1e3bc7408608f0cea1d46ef2e00fc9dc506af4f2fb7a8fb309ef8f",
+  "source_characters": 16955
+}

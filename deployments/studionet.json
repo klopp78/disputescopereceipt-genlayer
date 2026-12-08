@@ -1,0 +1,7 @@
+{
+  "chain_id": 61999,
+  "address": "0x09c54cCec244ACB0E1d6d8a1AA87b2171D584d3F",
+  "version": "disputescope.v1",
+  "source_commit": "49546d6fd747f98b056dbd9988aec5424e6bbc5b",
+  "deploy_transaction": "0x77629b237db83d214b9b7794e23f69da6f83acecd9812837cf027a74f84d7536"
+}

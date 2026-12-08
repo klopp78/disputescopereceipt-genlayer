@@ -1,0 +1,18 @@
+{
+  "project": "DisputeScopeReceipt",
+  "version": "disputescope.v1",
+  "source_commit": "49546d6fd747f98b056dbd9988aec5424e6bbc5b",
+  "repository": "https://github.com/klopp78/disputescopereceipt-genlayer",
+  "ci_run": "https://github.com/klopp78/disputescopereceipt-genlayer/actions/runs/48090834147",
+  "ci_status": "success",
+  "direct_mode_tests": 52,
+  "deployed": true,
+  "address": "0x09c54cCec244ACB0E1d6d8a1AA87b2171D584d3F",
+  "deployment_transaction": "0x77629b237db83d214b9b7794e23f69da6f83acecd9812837cf027a74f84d7536",
+  "deployment_status": "FINALIZED_SUCCESS_SOURCE_MATCHED",
+  "agreement_id": "dsa_52bce52caac46322f4f75ea9485c9f86213fb94ecff52b501eb9e61c834f92a7",
+  "proposal_transaction": "0xd284b41e1ac2e2050da08ebd007866c5e5bcfe6b6e37447e4be16980c934d42e",
+  "proposal_status": "FINALIZED_SUCCESS_UI_VERIFIED",
+  "reason": "User deployed. SDK independently verified deployment finality and complete source. Proposal finalized and exact agreement read from final state. Counterparty acceptance is prepared but not sent: browser safety review requires user to click Send Transaction.",
+  "portal_submitted": false
+}
